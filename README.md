@@ -12,6 +12,14 @@ A seat booking system for students to reserve seats on the school trip bus, join
 
 3. Submit parental consent within 48 hours to confirm your seat before the booking is cancelled.
 
-How to add a change:
+## How to add a change
 
-Team:
+1. Create a new branch from an issue using your name (for example, `docs-wesam`).
+
+2. Make your edits, commit with a clear message, and open a pull request using the template.
+
+3. Review the changes and merge the pull request into `main`.
+
+## Team
+
+- **وسام بدر الحربي (Wesam Bader Al-Harbi)** — `@Crane4` (Individual Project: Product Owner, Software Developer, QA Tester, QA Engineer)
